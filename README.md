@@ -1,12 +1,14 @@
-# Origins 5E
+<img width="1245" height="397" alt="image" src="https://github.com/user-attachments/assets/23d7860d-57b6-4f75-9c30-972698a5797d" /># Origins 5E
 
-8 powers left
+This project has been dropped although i would like to continue it in the future it would require a full rewrite of all of the current scripts to improve optimization. I would also like to port this to the new [Kaya](https://github.com/eggomods/kaya) system once it has been completed.
 
 ## About
 
 This is a data pack for Minecraft java edition that utilises the [origins mod](https://github.com/apace100/origins-fabric) for fabric it relies on this [resource pack](https://github.com/Ice424/Origins-5E-Resources)
 
 also requires [pehkui](https://github.com/Virtuoel/Pehkui)
+
+This pack adds rouge-like progression across 5 classes with different abilities purchasable from a shop using a new essence gained from trial chambers
 
 >[!WARNING]
 >this pack's item overrides start at predicate 0 & scoreboard are not prefixed which might make compatibility with other packs more hit & miss 
