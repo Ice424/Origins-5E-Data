@@ -1,5 +1,3 @@
-<img width="1245" height="397" alt="image" src="https://github.com/user-attachments/assets/23d7860d-57b6-4f75-9c30-972698a5797d" /># Origins 5E
-
 This project has been dropped although i would like to continue it in the future it would require a full rewrite of all of the current scripts to improve optimization. I would also like to port this to the new [Kaya](https://github.com/eggomods/kaya) system once it has been completed.
 
 ## About
